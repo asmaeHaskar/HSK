@@ -25,7 +25,7 @@ export const PRODUCTS: Product[] = [
     category: 'Masque',
     price: 38,
     description: 'Purifie en profondeur sans dessécher la peau.',
-    image: 'https://images.unsplash.com/photo-1596462502278-27bfdd403cc2?q=80&w=1887&auto=format&fit=crop',
+    image: 'https://i.pinimg.com/736x/6a/5f/74/6a5f7447b58cce45d3654e71aefa4cf5.jpg',
     tagline: 'Charbon Activé & Zinc'
   },
   {
